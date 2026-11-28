@@ -3,97 +3,103 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#0b0d12">
-  <meta name="description" content="Oli's portfolio — web development, Linux, electronics, and creative technology.">
-  <title>Oli — Developer & Maker</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <meta name="description" content="Oliver's personal portfolio. Web projects, Linux, electronics, and music.">
+  <meta name="theme-color" content="#f7f7f5">
+  <title>Oliver | Developer and Maker</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="styles.css">
   <script src="script.js" defer></script>
 </head>
 <body>
-  <div class="noise" aria-hidden="true"></div>
   <header class="site-header">
-    <a class="brand" href="#top" aria-label="Oli home"><span class="brand-mark">O</span><span>OLI<span class="muted">.DEV</span></span></a>
+    <a class="wordmark" href="#top">Oliver<span>.</span></a>
     <nav aria-label="Main navigation">
-      <a href="#work">Work</a>
+      <a href="#projects">Projects</a>
       <a href="#about">About</a>
       <a href="#interests">Interests</a>
-      <a class="nav-cta" href="https://github.com/sk8boi47-blip" target="_blank" rel="noreferrer">GitHub <span>↗</span></a>
+      <a href="https://github.com/sk8boi47-blip" target="_blank" rel="noreferrer">GitHub ↗</a>
     </nav>
   </header>
 
   <main id="top">
-    <section class="hero section-wrap">
-      <div class="hero-copy">
-        <p class="eyebrow"><span class="status-dot"></span> DEVELOPER IN PROGRESS · ALWAYS BUILDING</p>
-        <h1>Curious mind.<br><span class="gradient-text">Hands-on builder.</span></h1>
-        <p class="hero-lede">I’m Oli. I build things for the web, experiment with hardware, and keep learning how technology works under the hood.</p>
-        <div class="hero-actions">
-          <a class="button button-primary" href="#work">Explore my work <span>↓</span></a>
-          <a class="button button-quiet" href="https://github.com/sk8boi47-blip" target="_blank" rel="noreferrer">View GitHub ↗</a>
-        </div>
-      </div>
-      <div class="hero-panel" aria-label="Developer terminal illustration">
-        <div class="terminal-top"><div class="terminal-lights"><i></i><i></i><i></i></div><span>oli@workspace ~</span><span class="terminal-menu">•••</span></div>
-        <div class="terminal-body">
-          <p><span class="term-green">➜</span> <span class="term-blue">whoami</span></p>
-          <p class="term-output">developer / maker / learner</p>
-          <p><span class="term-green">➜</span> <span class="term-blue">ls interests/</span></p>
-          <p class="term-output">web/ linux/ hardware/ music/</p>
-          <p><span class="term-green">➜</span> <span class="term-blue">git status</span></p>
-          <p class="term-output"><span class="term-green">●</span> always building something</p>
-          <p class="terminal-cursor"><span class="term-green">➜</span> <span class="cursor"></span></p>
-        </div>
-        <div class="terminal-foot"><span>FLORIDA, USA</span><span>LEARNING BY BUILDING</span></div>
-      </div>
-      <div class="hero-bottom"><span>SCROLL TO EXPLORE</span><span class="scroll-line"></span><span>01 / 04</span></div>
+    <section class="intro">
+      <p class="small-heading">PERSONAL PORTFOLIO</p>
+      <h1>Hi, I'm Oliver.</h1>
+      <p class="intro-text">I like building things, figuring out how technology works, and learning something new with every project.</p>
+      <p class="intro-links"><a class="button" href="#projects">See my projects</a><a class="plain-link" href="https://github.com/sk8boi47-blip" target="_blank" rel="noreferrer">My GitHub ↗</a></p>
     </section>
 
-    <section class="section-wrap work-section" id="work">
-      <div class="section-heading"><div><p class="eyebrow">01 / SELECTED PROJECTS</p><h2>Things I’ve <span class="gradient-text">built.</span></h2></div><p class="section-note">A few experiments, projects, and ideas<br>that keep me learning.</p></div>
-      <div class="project-grid">
-        <article class="project-card project-featured">
-          <div class="project-top"><span class="project-index">01</span><span class="project-type">WEB · GAME</span></div>
-          <div class="project-art cookie-art"><div class="cookie-circle">✳</div><span class="art-label">COOKIE<br> COSMOS</span><span class="art-orbit"></span></div>
-          <div class="project-info"><h3>Cookie Cosmos</h3><p>A cookie-clicker game that started as a personal web project and grew into something classmates could play.</p><div class="tags"><span>JavaScript</span><span>Web</span><span>Game</span></div><a href="https://github.com/sk8boi47-blip/cookie-cosmos" target="_blank" rel="noreferrer" class="text-link">View repository ↗</a></div>
+    <section class="content-section" id="projects">
+      <div class="section-title">
+        <p class="small-heading">WHAT I'VE BEEN WORKING ON</p>
+        <h2>Projects</h2>
+      </div>
+      <div class="project-list">
+        <article class="project">
+          <div class="project-number">01</div>
+          <div>
+            <h3>Cookie Cosmos</h3>
+            <p>A browser-based cookie clicker game that started as a personal project and became something other people at school could play.</p>
+            <p class="project-meta">Web development · JavaScript</p>
+            <a href="https://github.com/sk8boi47-blip/cookie-cosmos" target="_blank" rel="noreferrer">View repository ↗</a>
+          </div>
         </article>
-        <article class="project-card">
-          <div class="project-top"><span class="project-index">02</span><span class="project-type">HARDWARE · CODE</span></div>
-          <div class="project-art pico-art"><div class="chip"><span>RP</span><b>PICO</b><small>MICROCONTROLLER</small></div><span class="circuit circuit-one"></span><span class="circuit circuit-two"></span></div>
-          <div class="project-info"><h3>Pico Experiments</h3><p>Learning MicroPython and exploring custom USB controls and physical button projects with a Raspberry Pi Pico.</p><div class="tags"><span>MicroPython</span><span>GPIO</span><span>USB</span></div><span class="text-link muted-link">In progress</span></div>
+        <article class="project">
+          <div class="project-number">02</div>
+          <div>
+            <h3>Raspberry Pi Pico experiments</h3>
+            <p>Small hardware projects using MicroPython, buttons, GPIO pins, and custom computer controls.</p>
+            <p class="project-meta">MicroPython · Electronics</p>
+            <span class="status">Ongoing experiments</span>
+          </div>
         </article>
-        <article class="project-card">
-          <div class="project-top"><span class="project-index">03</span><span class="project-type">WEB · PERSONAL</span></div>
-          <div class="project-art web-art"><div class="browser-window"><div class="browser-bar"><i></i><i></i><i></i></div><div class="browser-lines"><b></b><i></i><i></i><i></i></div></div><span class="web-orbit">↗</span></div>
-          <div class="project-info"><h3>Personal Web Projects</h3><p>Building and improving websites, experimenting with interface design, domains, hosting, and deployment.</p><div class="tags"><span>HTML</span><span>CSS</span><span>GitHub</span></div><a href="https://github.com/sk8boi47-blip" target="_blank" rel="noreferrer" class="text-link">Explore GitHub ↗</a></div>
+        <article class="project">
+          <div class="project-number">03</div>
+          <div>
+            <h3>Web development</h3>
+            <p>Learning by making websites, trying different layouts, and working with domains, GitHub, and GitHub Pages.</p>
+            <p class="project-meta">HTML · CSS · GitHub</p>
+            <a href="https://github.com/sk8boi47-blip" target="_blank" rel="noreferrer">See my repositories ↗</a>
+          </div>
         </article>
       </div>
     </section>
 
-    <section class="about-section" id="about">
-      <div class="section-wrap about-grid">
-        <div><p class="eyebrow">02 / A LITTLE ABOUT ME</p><h2>Learning how<br>the pieces <span class="gradient-text">connect.</span></h2></div>
-        <div class="about-copy"><p>I’m a student developer who enjoys figuring out how technology works, then turning that curiosity into something real.</p><p>Some days that means writing code for a website. Other days it means opening a terminal, wiring up a board, or trying a new idea with a microcontroller. I’m still learning, and that’s the point.</p><div class="about-stat-row"><div><strong>01</strong><span>Curiosity first</span></div><div><strong>∞</strong><span>Things to learn</span></div><div><strong>↗</strong><span>Always improving</span></div></div></div>
+    <section class="content-section about-section" id="about">
+      <div class="section-title">
+        <p class="small-heading">A LITTLE ABOUT ME</p>
+        <h2>Learning by doing.</h2>
+      </div>
+      <div class="about-copy">
+        <p>I'm a student who enjoys technology and making things. I usually learn best by trying something, breaking it, and working out how to fix it.</p>
+        <p>I'm still building my skills. Right now I'm spending time on web development, Linux, programming, and electronics. This site is where I'll keep track of projects as I make them.</p>
       </div>
     </section>
 
-    <section class="section-wrap interests-section" id="interests">
-      <div class="section-heading"><div><p class="eyebrow">03 / WHAT I EXPLORE</p><h2>More than <span class="gradient-text">just code.</span></h2></div><p class="section-note">A mix of technical and creative<br>interests that inspire my projects.</p></div>
-      <div class="interest-list">
-        <article><span class="interest-number">01</span><div><h3>Web development</h3><p>Building websites, learning front-end fundamentals, and making interfaces feel intentional.</p></div><span class="interest-symbol">⌘</span></article>
-        <article><span class="interest-number">02</span><div><h3>Linux & cybersecurity</h3><p>Exploring Linux, command-line tools, networking, and the foundations of ethical cybersecurity.</p></div><span class="interest-symbol">$_</span></article>
-        <article><span class="interest-number">03</span><div><h3>Electronics & hardware</h3><p>Experimenting with Raspberry Pi boards, microcontrollers, GPIO, and small hands-on builds.</p></div><span class="interest-symbol">⌁</span></article>
-        <article><span class="interest-number">04</span><div><h3>Music & creativity</h3><p>Studying jazz, playing guitar, and exploring how creative ideas can meet technology.</p></div><span class="interest-symbol">♫</span></article>
+    <section class="content-section" id="interests">
+      <div class="section-title">
+        <p class="small-heading">THINGS I LIKE LEARNING ABOUT</p>
+        <h2>Interests</h2>
       </div>
+      <ul class="interest-list">
+        <li><strong>Web development</strong><span>Making websites and learning front-end basics.</span></li>
+        <li><strong>Linux and cybersecurity</strong><span>Using the terminal and learning networking and security fundamentals.</span></li>
+        <li><strong>Electronics</strong><span>Experimenting with Raspberry Pi boards and microcontrollers.</span></li>
+        <li><strong>Music</strong><span>Jazz, guitar, and exploring new sounds.</span></li>
+      </ul>
     </section>
 
     <section class="contact-section">
-      <div class="section-wrap contact-inner"><p class="eyebrow">04 / THE NEXT BUILD</p><h2>Let’s see what<br><span class="gradient-text">comes next.</span></h2><p>More experiments. More projects. More things to learn.</p><a class="button button-primary" href="https://github.com/sk8boi47-blip" target="_blank" rel="noreferrer">Find me on GitHub ↗</a></div>
+      <p class="small-heading">ELSEWHERE</p>
+      <h2>Find me on GitHub.</h2>
+      <p>I'll keep adding projects here as I build them.</p>
+      <a class="button" href="https://github.com/sk8boi47-blip" target="_blank" rel="noreferrer">github.com/sk8boi47-blip ↗</a>
     </section>
   </main>
 
-  <footer class="site-footer"><a class="brand" href="#top"><span class="brand-mark">O</span><span>OLI<span class="muted">.DEV</span></span></a><span>Built with curiosity · <span id="year"></span></span><a href="#top">BACK TO TOP ↑</a></footer>
+  <footer class="site-footer">
+    <span>© <span id="year"></span> Oliver</span>
+    <a href="#top">Back to top ↑</a>
+  </footer>
 </body>
 </html>

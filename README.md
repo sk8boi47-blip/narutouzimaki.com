@@ -1,26 +1,25 @@
-# narutouzimaki.com
+# Oliver's Portfolio
 
-Personal portfolio for Oli, published with GitHub Pages.
+A simple personal portfolio built with HTML, CSS, and a small amount of JavaScript.
 
-## What's on the site
+## Sections
 
-- Selected projects: Cookie Cosmos, Raspberry Pi Pico experiments, and web development
-- About section focused on learning by building
-- Interests: web development, Linux and ethical cybersecurity, electronics, and music
-- Responsive layout for desktop, tablet, and mobile
-- Accessible focus styles and reduced-motion support
-- Lightweight HTML, CSS, and vanilla JavaScript
+- Introduction
+- Selected projects
+- About
+- Interests
+- GitHub link
 
-## Deploy
+## Projects featured
 
-This repository is configured for GitHub Pages from the `main` branch and the repository root.
+- Cookie Cosmos
+- Raspberry Pi Pico experiments
+- Personal web development
 
-The custom domain is configured in `CNAME`. DNS is managed through Namecheap.
+## Editing the site
 
-## Update content
+- Edit `index.html` to update text, project descriptions, and links.
+- Edit `styles.css` to change the appearance.
+- Edit `script.js` for the small footer year update.
 
-- Edit `index.html` to change text, links, and project cards.
-- Edit `styles.css` to change layout and visual design.
-- Edit `script.js` for small interactive enhancements.
-
-Keep personal contact details private unless you intentionally want them public.
+The site is published with GitHub Pages. The custom domain is configured in `CNAME`.
